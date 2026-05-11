@@ -5,6 +5,9 @@
 3. 
 ![RabbitMQ](/images/image1.png)
 
-4.
+4. 
 ![RabbitMQ](/images/image2.png)
 ![Publisher](/images/image3.png)
+
+5. 
+![](/images/image4.png)
