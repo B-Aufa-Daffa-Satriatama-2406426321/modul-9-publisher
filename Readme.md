@@ -2,4 +2,9 @@
 
 2. URL amqp://guest:guest@localhost:5672 yang sama pada publisher dan subscriber berarti keduanya terhubung ke message broker AMQP yang sama. Dengan demikian, publisher dapat mengirim pesan ke broker dan subscriber dapat menerima pesan dari broker tersebut melalui server yang sama.
 
+3. 
 ![RabbitMQ](/images/image1.png)
+
+4.
+![RabbitMQ](/images/image2.png)
+![Publisher](/images/image3.png)
